@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Adistya & Aji</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <div id="opening-screen">
+        <p class="opening-text">Dengan Hormat Mengundang Anda ke Pernikahan</p>
+        <h2 class="opening-nama">Adistya & Aji</h2>
+        <button id="open-button"><i class="fas fa-envelope-open"></i> Buka Undangan</button>
+    </div>
+
+    <div class="undangan-kontainer" style="display:none;">
+        <p class="greeting">Dengan Hormat Mengundang Anda</p>
+        <h1 class="nama">Adistya <span class="ampersand">&</span> Ajii</h1>
+        <p class="tanggal">26 Maret 2026</p>
+        <p class="kutipan">"Cinta adalah persahabatan yang terbakar, dan bintang-bintang menari dalam melodi hati kita."</p>
+        
+        <div class="countdown-section">
+            <h2 class="sub-judul">Menuju Hari Bahagia</h2>
+            <div id="countdown" class="countdown-timer"></div>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="event-details">
+            <h2 class="sub-judul">Detail Acara</h2>
+            <div class="event-box">
+                <i class="fas fa-church icon"></i>
+                <h3>Pemberkatan Nikah</h3>
+                <p>Kamis, 26 Maret 2026</p>
+                <p>Pukul 10:00 WIB</p>
+                <p>Rumah mempelai pria</p>
+                <p>Jl. Cambay 009/003 pakubeureum kertajati</p>
+                <a href="#" target="_blank" class="btn">Lihat Lokasi <i class="fas fa-map-marker-alt"></i></a>
+            </div>
+
+            <div class="event-box">
+                <i class="fas fa-glass-cheers icon"></i>
+                <h3>Resepsi Pernikahan</h3>
+                <p>Kamis, 26 Maret 2026</p>
+                <p>Pukul 13:00 WIB - Selesai</p>
+                <p>Rumah mempelai pria</p>
+                <p>Jl. Cambay 009/003 pakubeureum kertajati</p>
+                <a href="#" target="_blank" class="btn">Lihat Lokasi <i class="fas fa-map-marker-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="closing-remark">
+            <p>Kehadiran dan doa restu Bapak/Ibu/Saudara/i sekalian merupakan kehormatan dan kebahagiaan bagi kami.</p>
+            <p class="salam">Hormat Kami,</p>
+            <p class="pasangan-closing">Adistya & Aji</p>
+        </div>
+    </div>
+
+    <audio id="background-music" loop>
+        <source src="Christina_perri_-_-_A_Thousand_Years.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
